@@ -76,3 +76,5 @@ description: "PlebMachine is a human-centred Linux desktop orchestration project
 </section>
 
 </div>
+
+<!-- Refresh archive cards after shared heading-wrap and grid update. -->
