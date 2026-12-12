@@ -9,3 +9,6 @@ plugins:
   - jekyll-sitemap
 
 remote_theme: Plebware/pleb-theme
+project_section_slug: "machine"
+project_section_name: "PlebMachine"
+project_theme: "plebmachine"
