@@ -18,6 +18,16 @@ description: "PlebMachine is a human-centred Linux desktop orchestration project
   </div>
 </section>
 
+<div class="pw-home">
+<section class="pw-section" aria-labelledby="plebmachine-categories">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Explore the archive.</p><h2 id="plebmachine-categories">Browse PlebMachine by subject.</h2></div></div>
+  <p class="pw-section-intro">Explore the seven technical areas that organise PlebMachine's architecture, desktop integration, operating modes, tools, automation, user experience and development records.</p>
+  {% include project-category-index.html section_slug="machine" %}
+</section>
+</div>
+
+
+
 <section class="pw-section" aria-labelledby="pm-purpose">
   <div class="pw-section-head"><div><p class="pw-eyebrow">Project identity and purpose.</p><h2 id="pm-purpose">A desktop that adapts to the user.</h2></div></div>
   <p class="pw-section-intro">PlebMachine is a Linux desktop orchestration layer, not a replacement for the desktop environment. It explores how lightweight Linux systems can provide structured working environments while preserving the user's original configuration and keeping system logic understandable.</p>
