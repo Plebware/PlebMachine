@@ -1,3 +1,6 @@
+title: "PlebMachine"
+short_title: "PlebMachine"
+description: "The PlebMachine project: human-centred Linux desktop orchestration, modular tools, development and release documentation."
 baseurl: "/PlebMachine"
 url: "https://plebware.github.io"
 
